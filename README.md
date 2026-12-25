@@ -1,4 +1,52 @@
-# LinkedIn skills for Claude Code
+# Podawaa for Claude: LinkedIn plugin and skills
+
+Write a LinkedIn post with Claude, then schedule it, boost it and review the results without leaving the conversation. Claude shows you the exact post, account and time, and waits for your OK before anything goes out.
+
+This repository holds two plugins. Most people need only the first one.
+
+| Plugin | What it is | Needs |
+|---|---|---|
+| **`podawaa`** | One skill and the [Podawaa connector](https://github.com/Podawaa/linkedin-mcp): draft, publish, schedule, boost, read results | A Podawaa account, Free plan included. No API key |
+| `podawaa-linkedin` | Fifteen skills for LinkedIn strategy, writing and prospecting | Nothing for the ten method skills |
+
+## Install the `podawaa` plugin
+
+### Claude Code
+
+```
+/plugin marketplace add Podawaa/linkedin-claude-skills
+/plugin install podawaa@podawaa
+```
+
+Then type `/mcp`, choose podawaa and sign in.
+
+### Claude on the web or desktop
+
+Add the connector:
+
+1. Open Customize › Connectors, click **+ Add**, then **Add custom connector**.
+2. Name it `Podawaa` and paste `https://api-podawaa.com/api/mcp`.
+3. Click Connect, sign in or create a free account, and connect your LinkedIn account.
+
+On a Team or Enterprise plan, an Owner adds it first. The free Claude plan allows one custom connector.
+
+[Create your free Podawaa account](https://app.podawaa.com/claude?utm_source=github&utm_medium=readme&utm_campaign=linkedin-claude-skills)
+
+## Try it
+
+- "Draft a LinkedIn post from these notes. When I approve it, schedule it for Tuesday at 9am Paris time."
+- "Boost my last LinkedIn post with 20 reactions."
+- "Which of my recent posts worked best without a boost?"
+
+## Good to know
+
+- **Boosts.** A boost brings reactions from Podawaa members using their own LinkedIn accounts. The number per post depends on your plan: up to 20 on Free, 50 on Scale, 100 on Accelerate, 250 on Dominate. Nobody can promise reach or sales, or that LinkedIn carries no risk.
+- **What Claude can read.** The connection can read the posts in your Podawaa workspace, drafts included, and the results of your recent LinkedIn posts. You choose whether it may also publish and boost.
+- **Text posts only** through the connector. For an image, a video or a PDF, use the [Podawaa app](https://app.podawaa.com).
+- **Paid options.** A first comment and the best time to post need the Accelerate or Dominate plan. [See the plans](https://www.podawaa.com/plans?utm_source=github&utm_medium=readme&utm_campaign=linkedin-claude-skills).
+- **Stop at any time.** Disconnect on [this page](https://app.podawaa.com/claude/connect) or remove the connector in Claude. Posts already scheduled still go out: cancel them in Podawaa.
+
+## The `podawaa-linkedin` plugin
 
 Fifteen [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) for planning, writing, distributing and measuring LinkedIn content, and for prospecting without automating LinkedIn.
 
@@ -6,9 +54,9 @@ Ten of them are pure method: they need no account, no API key and no network acc
 
 Four prospecting skills read LinkedIn through a browser tool such as Claude in Chrome when one is available, or work from text you paste. They are read-only by design: they never send an invitation, a message or a comment, because LinkedIn prohibits browser extensions that automate activity. They prepare the work; you click.
 
-The last one, `podawaa`, publishes, schedules and boosts posts through the [Podawaa](https://podawaa.com) API and requires a paid Podawaa plan.
+The last one, also named `podawaa`, uses the older API key route. It needs the Accelerate or Dominate plan and is kept for people who already use it. To publish or boost from Claude today, install the `podawaa` plugin above. Do not use both to publish: each one could send the same post.
 
-## Install
+### Install
 
 As a plugin:
 
@@ -24,7 +72,7 @@ git clone https://github.com/Podawaa/linkedin-claude-skills
 cp -r linkedin-claude-skills/skills/* ~/.claude/skills/
 ```
 
-## Skills
+### Skills
 
 | Skill | What it does |
 |---|---|
@@ -46,7 +94,7 @@ cp -r linkedin-claude-skills/skills/* ~/.claude/skills/
 
 Every skill answers in the language you write to it.
 
-## Usage
+### Usage
 
 ```
 /linkedin-post-writer Turn these notes into a post: ...
@@ -54,6 +102,10 @@ Every skill answers in the language you write to it.
 /linkedin-growth-system Build a 30-day plan. I sell compliance audits to mid-size fintechs.
 /linkedin-prospect-signals Find 20 heads of finance who commented on posts about month-end close in the last 90 days.
 ```
+
+## Disclaimer
+
+Podawaa is an independent service. It is not affiliated with, endorsed by or sponsored by LinkedIn Corporation or Anthropic.
 
 ## License
 

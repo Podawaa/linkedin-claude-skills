@@ -1,0 +1,9 @@
+{
+  "name": "podawaa",
+  "displayName": "Podawaa",
+  "version": "1.0.0",
+  "description": "Write, schedule, boost and review your own LinkedIn posts from Claude, with your OK before anything goes out. Needs a Podawaa account, Free included.",
+  "author": { "name": "Podawaa", "url": "https://podawaa.com" },
+  "homepage": "https://podawaa.com",
+  "license": "MIT"
+}

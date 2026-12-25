@@ -1,13 +1,29 @@
 {
   "name": "podawaa",
-  "owner": { "name": "Podawaa" },
-  "metadata": { "description": "Podawaa skills for Claude Code.", "version": "1.2.0" },
+  "owner": {
+    "name": "Podawaa"
+  },
+  "metadata": {
+    "description": "Podawaa plugins for Claude: publish, schedule, boost and review your own LinkedIn posts, plus LinkedIn writing and strategy skills.",
+    "version": "1.3.0"
+  },
   "plugins": [
+    {
+      "name": "podawaa",
+      "description": "Write, schedule, boost and review your LinkedIn posts from Claude. One skill and the Podawaa connector. No API key, works on the Free plan.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Podawaa"
+      },
+      "source": "./plugins/podawaa"
+    },
     {
       "name": "podawaa-linkedin",
       "description": "Ten LinkedIn strategy skills, four read-only prospecting skills and a Podawaa publishing and boosting skill.",
       "version": "1.2.0",
-      "author": { "name": "Podawaa" },
+      "author": {
+        "name": "Podawaa"
+      },
       "source": "./"
     }
   ]

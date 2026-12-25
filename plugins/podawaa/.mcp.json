@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "podawaa": { "type": "http", "url": "https://api-podawaa.com/api/mcp" }
+  }
+}
